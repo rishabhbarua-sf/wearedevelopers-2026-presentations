@@ -450,60 +450,6 @@ kbd { font: inherit; color: var(--navy); background: var(--blue-light); padding:
     </aside>
   </section>
 
-  <section class="slide visual" id="copilot-app" data-section="Useful ideas" data-title="GitHub Copilot app: coordinate, extend, verify" data-time="1–2 minutes">
-    <div class="slide-kicker">02 / Useful ideas / GitHub Copilot app</div>
-    
-    <h2>Copilot: coordinate, extend, verify</h2>
-    <div class="copilot-grid">
-      <div class="copilot-image"><a href="#" data-embedded-image="copilot-workflows.png"><img data-embedded-src="copilot-workflows.png" alt="Copilot productivity infographic: projects, sessions, modes, and automations"></a><span>Projects &amp; parallel work</span></div>
-      <div class="copilot-image"><a href="#" data-embedded-image="copilot-advanced.png"><img data-embedded-src="copilot-advanced.png" alt="Copilot advanced infographic: orchestration, MCP, skills, and review"></a><span>Agents, tools &amp; review</span></div>
-      <div class="copilot-callout"><strong>One workspace.<br>Many workflows.</strong><p>Sessions · automations · canvases · MCP · skills</p><p class="note">Click either infographic to enlarge.</p></div>
-    </div>
-    <p class="visual-sub">Availability and approvals vary by configuration. Humans remain accountable.</p>
-    
-    <p class="source">Conference synthesis. <button data-notes>Notes, evidence &amp; caveats</button></p>
-    <aside class="speaker-notes">
-      <p>Explain the app as a place to coordinate work across tasks, not merely a chat box. The supplied infographic describes projects spanning repositories, progress and artifacts; isolated parallel sessions with dedicated worktrees and branches; and local or cloud sessions that can be resumed later.</p>
-      <p>It also describes interactive, plan, and autopilot modes, model selection (including bring-your-own-key where supported), GitHub issues, PR and CI integration, scheduled or on-demand automations, and canvases. Different modes imply different degrees of autonomy; the same permission and review expectations still apply.</p>
-      <p>This slide reports the user-provided overview rather than guaranteeing a particular feature is enabled. Availability and controls depend on the app version, platform, organization policy, entitlements, and configuration. Do not start automations or upload customer data as part of this presentation.</p>
-      <h3>Source</h3><ul><li><a href="#" data-embedded-image="copilot-workflows.png" target="_blank" rel="noopener">Supplied GitHub Copilot productivity features infographic</a>.</li><li>Conference photo <a href="#" data-embedded-image="harness.jpg" target="_blank" rel="noopener">Hamba harness</a> and attendee notes, page 1: the growing importance of agent harnesses.</li></ul>
-    
-
-      <p>The supplied advanced infographic illustrates multi-agent orchestration, stacked pull requests, follow-up on review comments or CI failures, and extensibility through MCP servers, skills, browser use, and computer use. It also mentions global instructions, session history via /chronicle, and quick chats.</p>
-      <p>These are illustrated capabilities, not a promise that every named feature or command is available in every Copilot surface or organization. Check the actual version, approvals, and permissions before demonstrating. In particular, never infer that an agent is allowed to merge a PR merely because the infographic depicts agent merge: repository rules and human approvals still govern.</p>
-      <p>Relate this to the industry's review challenge: parallel generation can increase the flow of changes. Pair coordination with scoped work, independent verification, required checks, and review of the highest-risk decisions.</p>
-      <p>The conference program also listed <a href="https://www.wearedevelopers.com/conference-india/agenda/sessions/more-agents-fewer-tabs-meet-the-github-copilot-app-1370658" target="_blank" rel="noopener">More Agents. Fewer Tabs. Meet the GitHub Copilot App</a>, a plan-to-PR demo, and <a href="https://www.wearedevelopers.com/conference-india/agenda/sessions/mastering-the-github-copilot-app-1370718" target="_blank" rel="noopener">Mastering the GitHub Copilot App</a>, a workshop on parallel sessions and review.</p>
-      <h3>Source</h3><ul><li><a href="#" data-embedded-image="copilot-advanced.png" target="_blank" rel="noopener">Supplied GitHub Copilot advanced capabilities infographic</a>.</li><li>Conference photo <a href="#" data-embedded-image="toolbox.jpg" target="_blank" rel="noopener">Too Many Agents: selecting the right abstraction</a>.</li></ul>
-    </aside>
-  </section>
-
-  <section class="slide visual" id="model-fit" data-section="Useful ideas" data-title="Pick the job before the model" data-time="1–2 minutes">
-    <div class="slide-kicker">02 / Useful ideas / model fit &amp; browser AI</div>
-    
-    <h2>Pick the job before the model</h2>
-    <div class="model-cards">
-      <div><span class="symbol">≡</span><h3>Classify</h3><p>Choose a known label</p><small>Ticket routing</small></div>
-      <div><span class="symbol">{ }</span><h3>Extract</h3><p>Return typed fields</p><small>Document metadata</small></div>
-      <div><span class="symbol">✦</span><h3>Generate</h3><p>Explain or compose</p><small>Summaries and drafts</small></div>
-    </div>
-    <div class="model-footer"><strong>On-device browser AI</strong><span>Useful for narrow tasks when supported. Feature-detect, offer a fallback, and validate output.</span></div>
-    
-    <p class="source">Conference synthesis. <button data-notes>Notes, evidence &amp; caveats</button></p>
-    <aside class="speaker-notes">
-      <p>The supplied deck names ModernBERT/BERT, Jev, Laya, Kev, Fern, and Blatent Struct. Keep the useful distinction between classification, structured extraction, and open-ended generation. Put vendor-specific selections on a watch list until licensing, availability, quality, hosting, and pricing are verified.</p>
-      <p>For a ShareFile example, a classifier may suggest a form field type; a structured model may extract candidate invoice fields; server code must still enforce tenant scope, totals, authorization, and allowed transitions. Do not treat an LLM's asserted confidence as calibrated probability.</p>
-      <p>Assess uncertainty and abstention on labeled ShareFile-shaped cases. Benchmark latency, accuracy by category, correction rate, and total cost per accepted result. Avoid copying the source deck's universal confidence, rule-safety, and cost claims without evidence.</p>
-      <h3>Source deck</h3><ul><li><a href="https://apoorvsinghal-sf.github.io/structured-and-decision-models-deck/#title" target="_blank" rel="noopener">Decision Models &amp; Blatent Struct</a>, all seven slides reviewed for content.</li></ul>
-    
-
-      <p>The source deck covers Language Detector, Translator, Summarizer, Prompt, and writing-assistance APIs. Prefer the narrowest available task API. Check capability using the same options used to create the session. API/channel support changes; consult the official documentation rather than hardcoding conference version claims.</p>
-      <p>A truly on-device inference path need not send the prompt to a server, but the model still needs initial provisioning and the application may have telemetry or other network activity. Don't translate this into a blanket privacy guarantee. Preserve authorization and tenant boundaries regardless of execution location.</p>
-      <p>Start with a user-controlled summary, not an authoritative replacement for source content. No covert cloud fallback for confidential text. If unavailable, preserve the existing thread-reading experience. Render model output as text, not HTML; validate structured output before use.</p>
-      <p>The cold/warm timing and hardware figures in the source deck are one laptop's observations, not performance promises. The controls in this consolidated presentation do not invoke a browser model or send any customer data.</p>
-      <h3>Sources</h3><ul><li><a href="https://apoorvsinghal-sf.github.io/built-in-ai-presentation/#/title" target="_blank" rel="noopener">Supplied Built-In AI in the Browser deck</a>. Its missing public slide-data module was retrieved to review all slide content.</li><li><a href="https://developer.chrome.com/docs/ai/built-in" target="_blank" rel="noopener">Chrome built-in AI documentation</a>.</li></ul>
-    </aside>
-  </section>
-
   <section class="slide visual" id="memory-cache" data-section="Useful ideas" data-title="Memory, retrieval, and caching are different" data-time="1–2 minutes">
     <div class="slide-kicker">02 / Useful ideas / context architecture</div>
     
@@ -546,7 +492,7 @@ kbd { font: inherit; color: var(--navy); background: var(--blue-light); padding:
     <div class="pill-row"><span class="pill">Choose the smallest useful AI</span><span class="pill">Engineer trust into the path</span><span class="pill">Measure the customer outcome</span></div>
     <a class="action-link" href="#photo-notebook">Explore the conference photo notebook &rarr;</a>
     <aside class="speaker-notes">
-      <p>This is the end of the main 13-slide session. One optional photo notebook follows. Use Overview to jump to it; End returns to this main closing slide.</p>
+      <p>This is the end of the main 11-slide session. One optional photo notebook follows. Use Overview to jump to it; End returns to this main closing slide.</p>
       <p>The conference takeaway is optimism with engineering discipline: AI creates room to do more; the team must convert that room into trustworthy, useful delivery. The ShareFile section remains intentionally open for later discussion.</p>
     </aside>
   </section>
@@ -597,7 +543,7 @@ kbd { font: inherit; color: var(--navy); background: var(--blue-light); padding:
 <nav class="toolbar" aria-label="Presentation controls">
   <div class="toolbar-group"><button type="button" id="overviewBtn" title="Overview (O)">Overview</button><span id="sectionLabel">Welcome</span></div>
   <div class="toolbar-group"><button type="button" id="notesBtn" title="Speaker notes and sources (N)">Notes</button><button type="button" id="fullscreenBtn" class="optional-control" title="Fullscreen (F)">Fullscreen</button><button type="button" id="printBtn" class="optional-control">Print / PDF</button><button type="button" id="helpBtn" title="Help (?)" aria-label="Presentation help">?</button></div>
-  <div class="toolbar-group"><button type="button" id="prevBtn" class="nav-button" aria-label="Previous slide">&larr;</button><span id="slideCounter" aria-live="polite">1 / 13</span><button type="button" id="nextBtn" class="nav-button" aria-label="Next slide">&rarr;</button></div>
+  <div class="toolbar-group"><button type="button" id="prevBtn" class="nav-button" aria-label="Previous slide">&larr;</button><span id="slideCounter" aria-live="polite">1 / 11</span><button type="button" id="nextBtn" class="nav-button" aria-label="Next slide">&rarr;</button></div>
 </nav>
 
 <dialog id="notesDialog" aria-labelledby="notesTitle">
@@ -605,7 +551,7 @@ kbd { font: inherit; color: var(--navy); background: var(--blue-light); padding:
   <div id="notesMeta"></div><div id="notesContent"></div>
 </dialog>
 <dialog id="overviewDialog" aria-labelledby="overviewTitle">
-  <div class="dialog-header"><h2 id="overviewTitle">13 slides + 1 optional photo notebook</h2><button type="button" data-close>Close / Esc</button></div>
+  <div class="dialog-header"><h2 id="overviewTitle">11 slides + 1 optional photo notebook</h2><button type="button" data-close>Close / Esc</button></div>
   <div id="overviewGrid" class="overview-grid"></div>
 </dialog>
 <dialog id="helpDialog" aria-labelledby="helpTitle">
@@ -617,7 +563,7 @@ kbd { font: inherit; color: var(--navy); background: var(--blue-light); padding:
     <li><kbd>O</kbd>: overview. <kbd>N</kbd>: speaker notes and sources. <kbd>F</kbd>: fullscreen. <kbd>Esc</kbd>: close a dialog.</li>
     <li>Swipe horizontally on touch devices. Landscape gives the clearest view.</li>
     <li>Click a photo to inspect it. Close the photo viewer to return to the slide.</li>
-    <li>Print / PDF exports all 14 slides, including the optional photo notebook. Use landscape and enable background graphics if your browser requires it.</li>
+    <li>Print / PDF exports all 12 slides, including the optional photo notebook. Use landscape and enable background graphics if your browser requires it.</li>
   </ul>
   <p>Suggested session: about 15–20 minutes with three presenter handoffs. Notes include timing, source caveats, and ShareFile examples. The speed slider is an authored illustration, not a live AI demo.</p>
   <p style="margin-top:16px">Share this HTML file directly. All presentation assets and conference photos are embedded. Links to the original online presentations and other web references require internet access; the conference PDF is not embedded. No meeting choices are stored.</p>
